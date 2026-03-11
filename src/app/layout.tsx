@@ -32,7 +32,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className="dark">
       <body
         className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased`}
       >
@@ -40,7 +40,9 @@ export default function RootLayout({
           <SidebarProvider>
             <AppSidebar />
             <SidebarInset>
-              <AppHeader />
+              <div className="max-w-[976px] mx-auto w-full pt-16">
+                <AppHeader />
+              </div>
               {/* DESIGNER: Main content area — padding/layout is in page or a shared wrapper */}
               {children}
             </SidebarInset>
